@@ -1,0 +1,17 @@
+{
+  "name": "loteria-caixa-proxy-api",
+  "version": "1.0.0",
+  "description": "API simples para consultar resultados da Lotofacil e outras loterias da Caixa, self-hosted",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.7",
+    "node-cache": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
